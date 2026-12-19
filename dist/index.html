@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sony WH-1000XM6 — Silence, perfected.</title>
+<meta name="theme-color" content="#050505">
+<meta name="description" content="Explore the sound and adaptive noise cancellation of Sony WH-1000XM6 headphones in an interactive cutaway.">
+<link rel="preload" as="image" href="hero.webp">
+<link rel="stylesheet" href="style.css">
+<script defer src="story.js"></script>
+</head>
+<body>
+<header>
+<button class="brand" data-go="0" aria-label="Sony overview">SONY</button>
+<nav id="links" aria-label="Product">
+<button data-go="0">Overview</button><button data-go=".28">Technology</button><button data-go=".52">Noise Cancelling</button><button data-spec>Specs</button><button data-go="1">Buy</button>
+</nav>
+<button class="cta" data-go=".28">Experience WH-1000XM6</button>
+<button id="menu" aria-label="Navigation" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
+</header>
+<main>
+<div class="stage">
+<canvas id="waves" aria-hidden="true"></canvas>
+<canvas id="product" role="img" aria-label="Matte black headphones separating into an illustrative view of the internal parts"></canvas>
+<section class="intro"><h1>Sony WH-1000XM6</h1><p>Silence, perfected.</p></section>
+<section class="chapter"><small>Engineering</small><h2>Precision-engineered for silence.</h2><p>Custom drivers and carefully controlled airflow bring voices into focus. Soft cushions seal gently around your ears for hours of listening.</p></section>
+<section class="chapter right"><small>Noise cancelling</small><h2>Adaptive noise cancelling, redefined.</h2><p>Twelve microphones listen in every direction. The QN3 processor adjusts in real time as the noise around you changes.</p></section>
+<section class="chapter"><small>Sound quality</small><h2>Immersive, lifelike sound.</h2><p>Hear the texture of a guitar string and the space around a voice. DSEE Extreme uses AI to restore detail lost in compression.</p></section>
+<section class="final"><h2>Hear everything. Feel nothing else.</h2><p>WH-1000XM6. Designed for focus, crafted for comfort.</p><div class="actions"><a class="cta" href="https://electronics.sony.com/audio/headphones/headband/p/wh1000xm6-b" target="_blank" rel="noopener">Experience WH-1000XM6</a><button data-spec>See full specs</button></div></section>
+<div id="caption">Illustrative cutaway</div>
+<footer>
+<button id="play"><span class="disc"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M5 3L13 8L5 13Z"/></svg></span><span id="playLabel">Play film</span></button>
+<button id="next"><span class="mouse"></span><span id="hint">Scroll to explore</span></button>
+<div class="progress"><b>01</b><div class="track"><i></i></div>05</div>
+</footer>
+</div>
+</main>
+<dialog aria-labelledby="specs">
+<button id="close" aria-label="Close specifications">×</button><small>Sony WH-1000XM6</small><h2 id="specs">Specifications</h2>
+<dl><dt>Design</dt><dd>Closed, over-ear</dd><dt>Driver</dt><dd>30 mm</dd><dt>Noise cancelling</dt><dd>QN3 · 12 microphones</dd><dt>Upscaling</dt><dd>DSEE Extreme</dd><dt>Playback with ANC</dt><dd>Up to 30 hours</dd><dt>Playback without ANC</dt><dd>Up to 40 hours</dd><dt>Bluetooth</dt><dd>5.3</dd></dl>
+<a class="cta" href="https://www.sony.com/electronics/support/wireless-headphones-bluetooth-headphones/wh-1000xm6/specifications" target="_blank" rel="noopener">Full specifications on Sony</a>
+</dialog>
+<audio src="film.m4a" preload="none"></audio>
+</body></html>
